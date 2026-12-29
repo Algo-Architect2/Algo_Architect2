@@ -1,4 +1,4 @@
-# 👋 Hello World, I am @Algo-Architect2
+# 👋 Hello World, I am [@Algo-Architect2](https://github.com/Algo-Architect2)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Building+Next-Gen+AI+Solutions;Architecting+Open-Source+Intelligence;Focusing+on+Efficiency+%26+Privacy" alt="Typing SVG" />
