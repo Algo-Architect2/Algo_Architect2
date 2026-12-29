@@ -36,8 +36,8 @@ I am a **Pseudonymous AI Architect and Developer** dedicated to designing and bu
 ### 💰 Support & Funding
 If you believe in my architectural vision for AI and want to back my open-source projects financially, you can support me through decentralized and private channels:
 
-* 🌌 **GitHub Sponsors:** Active on this profile (Click the Sponsor button above)
-* 🪙 **Web3 / Crypto Grants:** Open for decentralized funding via verified protocols.
+
+
 
 ---
 <p align="center">
